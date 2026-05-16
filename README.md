@@ -55,7 +55,6 @@ customer-churn-analysis/
 ├── Customer churn.pbix
 ├── Customer churn.xlsx
 ├── README.md
-└── screenshots/
 ```
 
 ---
