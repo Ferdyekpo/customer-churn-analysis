@@ -59,19 +59,6 @@ customer-churn-analysis/
 
 ---
 
-# Screenshots
-
-## Dashboard Overview
-(Add dashboard screenshot here)
-
-## Churn Analysis
-(Add churn KPI screenshot here)
-
-## Customer Segmentation
-(Add segmentation screenshot here)
-
----
-
 # Author
 
 ## Ferdinand Ekpo
